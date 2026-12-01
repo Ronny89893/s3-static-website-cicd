@@ -145,7 +145,7 @@ Result: Automatic deployment was successful.
 ## 8. Screenshots
 ![Homev1](https://github.com/Ronny89893/s3-static-website-cicd/blob/e417b4fa737243e6f2f32ec39fbf2de0ed2f18f3/Screenshots/Home.png)
 ![Homev2](https://github.com/Ronny89893/s3-static-website-cicd/blob/e417b4fa737243e6f2f32ec39fbf2de0ed2f18f3/Screenshots/Homev2.png)
-!(s3 Bucket](https://github.com/Ronny89893/s3-static-website-cicd/blob/e417b4fa737243e6f2f32ec39fbf2de0ed2f18f3/Screenshots/s3%20bucket.png)
+![s3 Bucket](https://github.com/Ronny89893/s3-static-website-cicd/blob/e417b4fa737243e6f2f32ec39fbf2de0ed2f18f3/Screenshots/s3%20bucket.png)
 
 ## 9. Project Outcome
 
