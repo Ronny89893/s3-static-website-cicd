@@ -1,6 +1,6 @@
 # AWS S3 Static Website Deployment with GitHub Actions (CI/CD)
 
-[!diagram](https://github.com/Ronny89893/s3-static-website-cicd/blob/e5b0a41da42dc34fa6d1a15c356fbd5d06000048/Screenshots/Diagram.png)
+![diagram](https://github.com/Ronny89893/s3-static-website-cicd/blob/e5b0a41da42dc34fa6d1a15c356fbd5d06000048/Screenshots/Diagram.png)
 
 ## 1. Project Overview
 This project demonstrates how to host a static website using Amazon S3 and automate website deployment through GitHub Actions (CI/CD).
