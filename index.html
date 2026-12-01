@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My S3 Website</title>
+  <style>
+    :root { --navy:#142b4a; --blue:#2f80ed; --pale:#edf5ff; --muted:#5e718b; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--navy); background:linear-gradient(180deg,#fff 0%,#f7fbff 100%); }
+    .page { min-height:100vh; display:flex; flex-direction:column; }
+    header { max-width:1100px; width:100%; margin:0 auto; padding:28px 24px; display:flex; align-items:center; justify-content:space-between; }
+    .brand { font-weight:750; font-size:1.1rem; letter-spacing:.02em; }
+    .brand span { color:#f59b24; }
+    .pill { background:#eef6ff; color:#2769bb; border:1px solid #d9eaff; padding:9px 14px; border-radius:999px; font-size:.86rem; font-weight:600; }
+    main { width:min(1100px,100%); margin:auto; padding:42px 24px 70px; display:grid; grid-template-columns:1.1fr .9fr; gap:36px; align-items:center; }
+    h1 { font-size:clamp(2.4rem,5vw,4rem); line-height:1.08; letter-spacing:-.04em; margin:0 0 20px; }
+    p { color:var(--muted); font-size:1.12rem; line-height:1.7; margin:0 0 26px; }
+    .status { display:inline-flex; align-items:center; gap:10px; border-radius:999px; padding:13px 18px; background:var(--blue); color:#fff; font-weight:700; box-shadow:0 10px 25px #2f80ed25; }
+    .check { display:grid; place-items:center; width:24px; height:24px; border-radius:50%; background:white; color:var(--blue); font-weight:900; }
+    .art { position:relative; border-radius:28px; background:linear-gradient(145deg,#f1f7ff,#e5f0ff); min-height:330px; overflow:hidden; display:grid; place-items:center; }
+    .cloud { position:absolute; width:110px; height:38px; background:#cfe4ff; border-radius:30px; opacity:.8; }
+    .cloud:before,.cloud:after { content:""; position:absolute; background:inherit; border-radius:50%; }
+    .cloud:before { width:48px;height:48px;left:18px;top:-20px; } .cloud:after { width:58px;height:58px;left:45px;top:-28px; }
+    .c1 { top:50px; left:35px; } .c2 { top:95px; right:25px; transform:scale(.8); }
+    .ground { position:absolute; bottom:30px; left:10%; right:10%; height:50px; background:#c9ddf8; border-radius:50%; }
+    .server { z-index:1; width:145px; position:absolute; left:24%; bottom:60px; }
+    .rack { background:#405b80; border-radius:12px; padding:13px; margin-bottom:8px; box-shadow:inset 0 -5px #2d4362; display:flex; gap:9px; align-items:center; }
+    .rack i { width:9px;height:9px;border-radius:50%;background:#9ce0bf;display:block; }
+    .bucket { z-index:2; position:absolute; right:23%; bottom:65px; width:105px;height:120px;background:#ff9f26;border-radius:14px 14px 25px 25px; box-shadow:inset 0 -8px #e78317; }
+    .bucket:before { content:"";position:absolute;top:-9px;left:-5px;right:-5px;height:18px;background:#ffb84f;border-radius:12px; }
+    .bucket:after { content:"⌣"; position:absolute; color:white; font-size:52px; font-weight:300; top:23px; left:24px; transform:rotate(5deg); }
+    footer { margin-top:auto; text-align:center; padding:24px; color:#8092a8; font-size:.9rem; }
+    @media(max-width:760px) { main { grid-template-columns:1fr; padding-top:24px; } .art { min-height:290px; } header { padding:20px; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand">cloud<span>•</span>site</div>
+      <div class="pill">Static website · S3</div>
+    </header>
+    <main>
+      <section>
+        <h1>Welcome to<br>My S3 Website!</h1>
+        <p>A little website hosted in the cloud. This page is deployed using Amazon S3 and a CI/CD pipeline.</p>
+        <div class="status"><span class="check">✓</span> Deployment successful</div>
+      </section>
+      <div class="art" role="img" aria-label="Illustration of cloud servers and storage">
+        <div class="cloud c1"></div><div class="cloud c2"></div>
+        <div class="ground"></div>
+        <div class="server">
+          <div class="rack"><i></i><i></i></div>
+          <div class="rack"><i></i><i></i></div>
+          <div class="rack"><i></i><i></i></div>
+        </div>
+        <div class="bucket" aria-hidden="true"></div>
+      </div>
+    </main>
+    <footer>Made with a little cloud magic ☁</footer>
+  </div>
+</body>
+</html>
