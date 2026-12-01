@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — Page Not Found</title>
+  <style>
+    :root { --navy:#142b4a; --blue:#2f80ed; --muted:#5e718b; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--navy); background:linear-gradient(180deg,#fff 0%,#f7fbff 100%); display:flex; flex-direction:column; }
+    header { max-width:1100px; width:100%; margin:0 auto; padding:28px 24px; }
+    .brand { font-weight:750; font-size:1.1rem; letter-spacing:.02em; } .brand span { color:#f59b24; }
+    main { flex:1; width:min(1100px,100%); margin:auto; padding:30px 24px 70px; display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+    h1 { font-size:clamp(4.5rem,11vw,8rem); letter-spacing:-.06em; line-height:1; margin:0 0 10px; }
+    h2 { font-size:clamp(1.8rem,4vw,3rem); letter-spacing:-.035em; margin:0 0 18px; }
+    p { color:var(--muted); font-size:1.12rem; line-height:1.7; margin:0 0 26px; }
+    a { display:inline-flex; text-decoration:none; align-items:center; gap:10px; background:var(--blue); color:white; padding:14px 20px; border-radius:999px; font-weight:700; box-shadow:0 10px 25px #2f80ed25; transition:transform .18s,box-shadow .18s; }
+    a:hover { transform:translateY(-2px); box-shadow:0 14px 28px #2f80ed35; }
+    .art { min-height:330px; border-radius:28px; background:linear-gradient(145deg,#f1f7ff,#e5f0ff); position:relative; display:grid; place-items:center; overflow:hidden; }
+    .cloud { position:absolute; width:110px;height:38px;background:#cfe4ff;border-radius:30px;opacity:.8; }
+    .cloud:before,.cloud:after { content:"";position:absolute;background:inherit;border-radius:50%; }
+    .cloud:before { width:48px;height:48px;left:18px;top:-20px; } .cloud:after { width:58px;height:58px;left:45px;top:-28px; }
+    .c1 { top:45px; left:35px; } .c2 { top:88px; right:25px; transform:scale(.8); }
+    .ground { position:absolute; bottom:38px; left:10%; right:10%; height:40px; background:#c9ddf8; border-radius:50%; }
+    .sign { z-index:1; position:relative; transform:rotate(-5deg); background:#c58b54; border:9px solid #a86f3d; border-radius:12px; padding:25px 36px; box-shadow:0 15px 25px #405b8020; color:#fff; font-size:2.6rem; font-weight:800; }
+    .sign:before,.sign:after { content:"";position:absolute;width:13px;height:60px;background:#a86f3d;bottom:-60px; }
+    .sign:before { left:25px; } .sign:after { right:25px; }
+    footer { text-align:center; padding:24px; color:#8092a8; font-size:.9rem; }
+    @media(max-width:760px) { main { grid-template-columns:1fr; padding-top:24px; } .art { min-height:290px; } header { padding:20px; } }
+  </style>
+</head>
+<body>
+  <header><div class="brand">cloud<span>•</span>site</div></header>
+  <main>
+    <section>
+      <h1>404</h1>
+      <h2>Page not found</h2>
+      <p>Oops! The page you're looking for doesn't seem to exist. It may have moved or the link may be incorrect.</p>
+      <a href="index.html">← Return to home page</a>
+    </section>
+    <div class="art" role="img" aria-label="Illustration of a 404 sign">
+      <div class="cloud c1"></div><div class="cloud c2"></div>
+      <div class="ground"></div>
+      <div class="sign">404</div>
+    </div>
+  </main>
+  <footer>Nothing to see here — let's get you back home.</footer>
+</body>
+</html>
